@@ -39,7 +39,7 @@ I actively contribute to the field of AI, specifically in **Context Distillation
 
 | Type | Publication / Paper | Links |
 | :--- | :--- | :--- |
-| **Preprint** | **Incremental Context Distillation (ICD): A Tiered Memory Architecture**<br>Proposed a Short-Term/Long-Term memory system for LLMs.<br>• Achieved **78% reduction** in token load.<br>• Achieved **98% Context Retention Score (CRS)**. | [![PDF](https://img.shields.io/badge/View-Preprint_PDF-b31b1b?style=flat-square&logo=adobe-acrobat-reader&logoColor=white)](https://drive.google.com/file/d/1Nzib6N8NHDKz1RJj9i2bXBiLuxIpfxuC/view) |
+| **Preprint** | **Incremental Context Distillation (ICD): A Tiered Memory Architecture**<br>Proposed a Short-Term/Long-Term memory system for LLMs.<br>• Achieved **78% reduction** in token load.<br>• Achieved **98% Context Retention Score (CRS)**. | [![IEEE](https://img.shields.io/badge/IEEE-Xplore-00629B?style=flat-square&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/document/11377630) |
 | **IEEE Conference** | **Image Caption Generator with CLIP Interrogator**<br>Presented at the Peer-reviewed IEEE International Conference on Interdisciplinary Approaches in Technology and Management for Social Innovation at IIM Gwalior *(IATMSI-2025)*.<br>Explores AI-driven image captioning leveraging CLIP for enhanced computer vision and NLP intersection. | [![IEEE](https://img.shields.io/badge/IEEE-Xplore-00629B?style=flat-square&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/document/10985030) |
 
 ### ⚖️ Academic Service & Peer Review
